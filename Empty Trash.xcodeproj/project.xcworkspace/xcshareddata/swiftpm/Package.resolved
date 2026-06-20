@@ -1,0 +1,15 @@
+{
+  "originHash" : "3c3f73abfc6b549c33dabd5b87817e47057d4a6cc2728404070251f9b23c421f",
+  "pins" : [
+    {
+      "identity" : "filewatcher",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/eonist/FileWatcher",
+      "state" : {
+        "revision" : "e67c2a99502eade343fecabeca8c57e749a55b59",
+        "version" : "0.2.3"
+      }
+    }
+  ],
+  "version" : 3
+}
